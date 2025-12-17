@@ -1,0 +1,10 @@
+/workspaces/blazerWebApp/MyBlazorApp/obj/Debug/net10.0/EmbeddedAttribute.cs
+/workspaces/blazerWebApp/MyBlazorApp/obj/Debug/net10.0/ValidatableTypeAttribute.cs
+/workspaces/blazerWebApp/MyBlazorApp/obj/Debug/net10.0/MyBlazorApp.csproj.AssemblyReference.cache
+/workspaces/blazerWebApp/MyBlazorApp/obj/Debug/net10.0/rpswa.dswa.cache.json
+/workspaces/blazerWebApp/MyBlazorApp/obj/Debug/net10.0/MyBlazorApp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/blazerWebApp/MyBlazorApp/obj/Debug/net10.0/MyBlazorApp.AssemblyInfoInputs.cache
+/workspaces/blazerWebApp/MyBlazorApp/obj/Debug/net10.0/MyBlazorApp.AssemblyInfo.cs
+/workspaces/blazerWebApp/MyBlazorApp/obj/Debug/net10.0/MyBlazorApp.csproj.CoreCompileInputs.cache
+/workspaces/blazerWebApp/MyBlazorApp/obj/Debug/net10.0/MyBlazorApp.MvcApplicationPartsAssemblyInfo.cache
+/workspaces/blazerWebApp/MyBlazorApp/obj/Debug/net10.0/MyBlazorApp.sourcelink.json
